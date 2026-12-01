@@ -2,7 +2,7 @@
 <h3 align="center">Full Stack Dev | MERN & Java Spring Boot | Educator<a href="https://www.youtube.com/@ProgramProfessor" target="_blank">@Program Proffessor</a></h3>
 
 
-- 🌱 I’m currently learning **Microservices Design Using Spring Cloud**  
+- 🌱 I’m currently learning **Spring AI**  
 - 👨‍💻 All of my projects are available at [My Portfolio](https://portfolio-one-beryl-squ6qv8ixt.vercel.app/)  
 - 💬 Ask me about **Java, Spring Boot, Node**  
 - 📫 Reach me at **arunrajasekaran1209@gmail.com**  
